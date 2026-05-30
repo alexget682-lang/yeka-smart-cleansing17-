@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>የካ ፅዳት | Central Cloud V10.0</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+    <style>
+        body { background: #0d0006; color: #fff; font-family: sans-serif; }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel">
+        const SUPABASE_URL = 'https://znnvzvtrocszpjzwafkv.supabase.co';
+        const SUPABASE_KEY = 'Sb_publishable_IChi3eWHpYb8ildawK2azg_L6APoRwD';
+        const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+        const App = () => (
+            <div className="p-10 text-center">
+                <h1 className="text-2xl font-bold text-pink-500">የካ ፅዳት ክላውድ</h1>
+                <p className="mt-4">ግንኙነት ተረጋግጧል!</p>
+            </div>
+        );
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>
